@@ -8,6 +8,7 @@ A simple Python project to manage tasks in memory.
 - List all tasks
 - Find a task by ID
 - Mark a task as completed
+- Update a task title by ID
 - Filter tasks by status (pending or completed)
 - Delete a task by ID
 
