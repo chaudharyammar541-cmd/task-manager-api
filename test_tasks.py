@@ -25,6 +25,12 @@ class TestTasks(unittest.TestCase):
         self.assertEqual(len(tasks.filter_tasks("completed")), 1)
         self.assertEqual(len(tasks.filter_tasks("pending")), 1)
 
+    def test_update(self):
+        tasks.add_task("Learn Python", 1)
+        self.assertTrue(tasks.update_task(1, "Learn Python functions"))
+        self.assertFalse(tasks.update_task(99, "Nobody"))
+        self.assertEqual(tasks.find_task(1)["title"], "Learn Python functions")
+
     def test_delete(self):
         tasks.add_task("Learn Python", 1)
         self.assertTrue(tasks.delete_task(1))
