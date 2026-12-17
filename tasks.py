@@ -30,6 +30,14 @@ def filter_tasks(status):
     return [task for task in tasks if task["status"] == status]
 
 
+def update_task(task_id, new_title):
+    task = find_task(task_id)
+    if task is None:
+        return False
+    task["title"] = new_title
+    return True
+
+
 def delete_task(task_id):
     task = find_task(task_id)
     if task is None:
