@@ -50,3 +50,5 @@ Basic version complete.
 - Save tasks in a SQL database
 - Add due dates and priorities
 - Turn it into a REST API with FastAPI
+---
+By Ammar Nadeem — Software Engineering Student (5th Semester) @ UMT Lahore | Aspiring Backend Developer
